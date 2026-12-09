@@ -4,6 +4,7 @@
 // @version      0.1.28
 // @description  Find the strongest bases of players in selected alliances.
 // @author       Harzi
+// @license       Harzi Harzi Free Use License
 // @match        https://*.alliances.commandandconquer.com/*/*
 // @grant        none
 // @downloadURL  https://raw.githubusercontent.com/Harzi66/CnC-TA-Off-Finder-Harzi-Edition/main/CnC-TA-OFF-Finder%20-%20HE.user.js
